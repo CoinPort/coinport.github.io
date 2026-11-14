@@ -51,7 +51,7 @@ CoinPort may offer any of the following opportunities for staff development:
 
 ## 7. Regulatory Requirements
 
-CoinPort Pty Ltd is registered with and regulated by the Australian Securities and Investments Commission (ASIC) and Australian Transaction Reports and Analysis Centre (AUSTRAC).
+CoinPort Pty Ltd is registered with the Australian Transaction Reports and Analysis Centre (AUSTRAC) as a Virtual Asset Service Provider.
 
 There is a requirement that all staff undertake approved education and training for Anti-Money Laundering (AML) and Counter-Terrorism Funding (CTF) before commencing work with CoinPort Pty Ltd.
 

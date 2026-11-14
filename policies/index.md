@@ -4,7 +4,7 @@ layout: default
 
 # CoinPort Policy Hub
 
-Welcome to the official repository of CoinPort's governance and compliance documents. This page provides direct access to our core policies and procedures, which underpin our commitment to regulatory compliance, security, and ethical operations as a licensed Australian cryptocurrency exchange.
+Welcome to the official repository of CoinPort's governance and compliance documents. This page provides direct access to our core policies and procedures, which underpin our commitment to regulatory compliance, security, and ethical operations as an AUSTRAC-registered Australian cryptocurrency exchange.
 
 All documents are reviewed annually and updated in accordance with changes in Australian law and industry best practices.
 
@@ -20,7 +20,7 @@ All documents are reviewed annually and updated in accordance with changes in Au
 ## 🔒 Compliance & Governance
 
 CoinPort Pty Ltd operates under the following key regulatory frameworks:
-- **Australian Financial Services Licence (AFSL)**
+- **Australian Financial Services Licence (AFSL)**: application lodged with ASIC, not yet granted
 - **AUSTRAC Registration** as a Virtual Asset Service Provider (VASP)
 - **Privacy Act 1988** (including the Notifiable Data Breaches scheme)
 - **Corporations Act 2001**
