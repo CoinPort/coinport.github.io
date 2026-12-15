@@ -30,13 +30,23 @@ We may collect and use the following information:
 Please note that biometric information is classified as sensitive information under the *Privacy Act 1988* (Cth). CoinPort collects this information solely for the purposes of verifying your identity in compliance with our legal and regulatory obligations. This information is handled with the highest level of care and is not used for any other purpose without your explicit consent.
 
 
+## Who do we share your information with?
+
+We share personal information only where we need to in order to provide our services, or where the law requires it:
+
+- **Identity verification and screening providers:** to verify your identity and screen transactions, as the *Anti-Money Laundering and Counter-Terrorism Financing Act 2006* (Cth) requires.
+- **Other exchanges, for the Travel Rule:** Australian law requires us to pass on information about the sender and the recipient of every crypto transfer, whatever the amount. When you send crypto to another virtual asset service provider, we send that provider your full name, residential address, CoinPort customer number, the recipient's name and the details of the transfer. When you receive crypto from another provider, it sends us the sender's details, which we keep and check. We send this information only to a provider we have verified, encrypted so that only that provider can read it, including through the TRUST Travel Rule network.
+- **Banks and payment providers:** to process your AUD deposits and withdrawals.
+- **Regulators, tax authorities and law enforcement:** including AUSTRAC and the Australian Taxation Office, where the law requires.
+- **Our service providers:** such as hosting, customer support and messaging providers, who handle information on our behalf.
+
 ## Overseas Disclosure of Personal Information
 
 CoinPort engages service providers located overseas to help us verify your identity and detect financial crime. In particular:
 
 - We use an identity verification service provider located in the United States to conduct identity verification checks, which may involve disclosing your name, identity document details, and biometric verification data to that provider.
 - We use a blockchain analytics service provider located in Hong Kong to screen transactions for financial crime risk; this provider receives only blockchain wallet addresses and transaction data, not your name or other personal identifying information.
-- Once CoinPort's Travel Rule obligations take effect, originator and beneficiary information for eligible transactions may also be disclosed to counterparty virtual asset service providers located overseas, in the jurisdiction where the receiving or sending provider operates, via a secure Travel Rule messaging network.
+- Under the Travel Rule, sender and recipient information for crypto transfers is disclosed to the other virtual asset service provider, which may be located overseas (for example in the United States, the United Kingdom, Europe or Asia), through a secure Travel Rule messaging network or another secure channel.
 
 Before disclosing your personal information to an overseas recipient, we take reasonable steps to ensure that the recipient handles your information consistently with the Australian Privacy Principles, including through contractual data protection commitments, or that the recipient is otherwise subject to a comparable privacy law. If you would like more information about the overseas recipients of your personal information, please contact us using the details below.
 
@@ -80,4 +90,4 @@ CoinPort will obtain the Customer's consent to any material changes in this Priv
 If you have any questions, comments, or concerns regarding our Privacy Policy and/or practices as they relate to the Platform, please contact us at support@coinport.com.au.
 
 
-*Last updated: 31-Aug-2026*
+*Last updated: 15-Dec-2026*
