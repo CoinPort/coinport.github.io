@@ -73,6 +73,19 @@ We will constantly seek to update our security measures but please note we give 
 CoinPort retains the Customer's personal data for a minimum of **7 years** following the termination of the contractual relationship, in accordance with the record-keeping obligations under the *Anti-Money Laundering and Counter-Terrorism Financing Act 2006* (Cth). A longer retention period may be necessary due to guarantee, warranty, or any other statutory requirements applicable to CoinPort, or for the duration of any legal disputes in which the data are required as evidence, or for as long as there are other legitimate interests in retention.
 
 
+## Close your account and delete your data
+
+This section applies to the CoinPort website and the CoinPort app on Google Play, both operated by CoinPort.
+
+**How to ask.** Email support@coinport.com.au from the email address on your CoinPort account, with the subject "Close my account". If you are a peer-to-peer customer without a CoinPort login, tell us the name and phone number on your customer record instead. We will confirm it is you before acting, and reply within 30 days.
+
+**Before we close it.** Withdraw or sell any balance first. We cannot close an account that still holds funds or has an open order, deposit or withdrawal.
+
+**What we delete.** Your login, saved payees and wallet addresses, preferences, and any marketing and notification settings. You will no longer be able to sign in.
+
+**What we must keep.** As an AUSTRAC-registered business we must keep your identity verification records, transaction history and related records for **7 years** after the account is closed (see Retention of Personal Information above). We keep them securely, use them only to meet our legal obligations, and delete them when that period ends.
+
+
 ## Links
 
 It is important to understand that this Privacy Policy only applies to our website. There may be links to external sites on our website. We do not control any of the content or sources on those external websites. Once you leave our website, you agree that we are in no way responsible for any of those external sites including, without limitation, any content, policies, failures, promotions, products, services or actions and/or any damages, losses, failures or problems caused by, relating to or arising from that website.
