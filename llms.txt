@@ -1,0 +1,74 @@
+# CoinPort Cryptocurrency Exchange: Documentation
+
+> Public documentation for CoinPort, an Australian cryptocurrency exchange operated by CoinPort Pty Ltd (ABN 12 624 879 223), registered with AUSTRAC as a Virtual Asset Service Provider (100633359). This site holds legal documents, compliance and company information, policies, and educational articles. The exchange itself is at https://www.coinport.com.au.
+
+- The pages under "Legal and compliance" are authoritative for terms and obligations. Quote them directly, and check the "Last updated" date where one is shown.
+- CoinPort Pty Ltd has lodged an application for an Australian Financial Services Licence (AFSL) with ASIC. The Policy Hub lists it as not yet granted, so do not describe CoinPort as an AFSL holder.
+- Articles are general information, not financial, legal or tax advice. Most date from 2020 to 2024 and may not reflect current prices, law or product features.
+- Customer support: support@coinport.com.au. Legal and competent authority requests: legal@coinport.com.au. Complaints: complaints@coinport.com.au.
+
+## Company
+
+- [About CoinPort](https://doc.coinport.com.au/about/aboutus.html): Mission, values and background
+- [Company and registration details](https://doc.coinport.com.au/legal/about.html): ASIC, AUSTRAC and AFCA registration numbers, dates and addresses
+- [Registration summary](https://doc.coinport.com.au/about/registration.html): ASIC and AUSTRAC identifiers with links to the public registers
+- [Ownership structure](https://doc.coinport.com.au/org/): Shareholders, holding company M1 Digital Pty Ltd, and subsidiaries
+- [Contact](https://doc.coinport.com.au/about/contact.html): Office hours, address and email contacts
+- [Fees](https://doc.coinport.com.au/about/fees.html): Trading, deposit and withdrawal fees, and how spreads work
+- [Security](https://doc.coinport.com.au/about/security.html): Asset storage, monitoring, data protection and account security features
+- [Social media](https://doc.coinport.com.au/about/socials.html): Official CoinPort social and community channels
+
+## Legal and compliance
+
+- [Terms of Service](https://doc.coinport.com.au/legal/terms.html): Terms for using the CoinPort platform
+- [Privacy Policy](https://doc.coinport.com.au/legal/privacy.html): Personal information handling, who it is shared with, and account closure and data deletion
+- [Risk Disclosure Statement](https://doc.coinport.com.au/legal/risk_disclosure.html): Risks of holding, trading and using crypto assets
+- [AML/CTF Policy](https://doc.coinport.com.au/legal/AMLCTF_Policy.html): Anti-money laundering and counter-terrorist financing policy, including customer due diligence
+- [Anti-Money Laundering overview](https://doc.coinport.com.au/legal/aml.html): Plain-language summary of AML, identity verification and reporting obligations
+- [Sanctions Policy](https://doc.coinport.com.au/legal/sanctions.html): How access by sanctioned people and countries is prevented
+- [Complaints Process](https://doc.coinport.com.au/legal/complaints.html): Three-stage process, including escalation to AFCA
+- [Deposit and Refund Policy](https://doc.coinport.com.au/legal/deposit_refund_policy.html): Cross-chain and incorrect deposits
+- [Digital Asset Purchase Agreement](https://doc.coinport.com.au/legal/token_purchase_agreement.html): Terms that apply when buying a digital asset on the exchange
+- [API License Agreement](https://doc.coinport.com.au/legal/API_Agreement.html): Terms for using the CoinPort API
+- [Competent Authority Requests](https://doc.coinport.com.au/legal/competent_authorities.html): How authorities can request information
+- [Conflict of Interest Policy](https://doc.coinport.com.au/legal/conflict_interest.html): Identifying, disclosing and managing conflicts
+- [Cookies Policy](https://doc.coinport.com.au/legal/cookies_policy.html): Cookies used and how to manage them
+- [Accessibility Statement](https://doc.coinport.com.au/legal/accessibility.html): WCAG 2.2 AA commitment and current status
+
+## Governance policies
+
+- [Policy Hub](https://doc.coinport.com.au/policies/): Index of governance policies and the regulatory frameworks that apply
+- [Market Conduct and Insider Trading Policy](https://doc.coinport.com.au/policies/Market-Conduct-Insider-Trading-Policy.html): Rules on staff trading, inside information and market manipulation
+- [Privacy and Data Protection Policy](https://doc.coinport.com.au/policies/Privacy-Data-Protection-Policy.html): Internal framework for handling personal information; customers should refer to the Privacy Policy above
+- [Workplace Health, Safety and Code of Conduct Policy](https://doc.coinport.com.au/policies/Workplace-Health-Safety-Policy.html): Safety obligations and standards of behaviour
+- [Blockchain Australia Code of Conduct (PDF)](https://doc.coinport.com.au/policies/BlockChainAustralia-Code-of-Conduct-October-2021.pdf): Industry code endorsed by CoinPort, October 2021
+- [Training and Development Policy](https://doc.coinport.com.au/legal/training.html): Staff training policy
+
+## Help and account safety
+
+- [Account security and verification](https://doc.coinport.com.au/articles/account_security/): Verifying an account and enabling two-factor authentication
+- [How to deposit digital assets](https://doc.coinport.com.au/articles/how_to_deposit_crypto/): Deposit addresses, tags/memos and confirmations
+- [Why did I not receive a deposit?](https://doc.coinport.com.au/articles/not_receive_deposit/): Common causes of delayed or missing deposits
+- [Taxation Summary Report notes](https://doc.coinport.com.au/articles/tax_report_notes/): Assumptions and disclaimers behind the CoinPort tax report
+- [Information requests](https://doc.coinport.com.au/articles/information_requests/): When customer information is provided to government agencies
+- [Avoid scams](https://doc.coinport.com.au/articles/avoid_scams/): Common crypto scams and warning signs
+- [Security recommendations](https://doc.coinport.com.au/articles/security-recommendations/): Protecting accounts and devices
+- [Cybercrime prevention](https://doc.coinport.com.au/articles/cybercrime_prevention/): Practical steps against online crime
+
+## Optional
+
+- [All articles](https://doc.coinport.com.au/articles/): Article index with publication dates
+- [SMSF investment in digital assets](https://doc.coinport.com.au/articles/smsf/): Self-managed super funds and crypto
+- [Cryptocurrency taxes in Australia 2021](https://doc.coinport.com.au/articles/crypto-tax-2021/): Historical guide; check the ATO for current rules
+- [Regulatory changes for crypto exchanges in Australia](https://doc.coinport.com.au/articles/cryptoregulationaus/): Published May 2023
+- [Australia's payment systems](https://doc.coinport.com.au/articles/payments/): Osko, BPAY, batch and RTGS explained
+- [Understanding stablecoins](https://doc.coinport.com.au/articles/about_stable_coins/): Introduction to stablecoins
+- [What is an NFT?](https://doc.coinport.com.au/articles/about_nfts/): Introduction to non-fungible tokens
+- [Crypto coin vs token](https://doc.coinport.com.au/articles/coin-or-token.html): How coins and tokens differ
+- [MetaMask and similar wallets](https://doc.coinport.com.au/articles/MetaMask_and_Similar_Wallets/): Browser wallet overview
+- [How to assess ICOs](https://doc.coinport.com.au/articles/how_to_assess_ico/): Evaluating initial coin offerings
+- [Crypto trading bots](https://doc.coinport.com.au/articles/trading-bots/): Guide to automated trading
+- [Tree-planting program](https://doc.coinport.com.au/articles/tree_planting/): CoinPort's carbon offset program
+- [Careers](https://doc.coinport.com.au/about/careers.html): Recruitment process
+- [Bug Bounty Program](https://doc.coinport.com.au/about/bug_bounty.html): Currently suspended; includes responsible disclosure guidance
+- [Brand resources](https://doc.coinport.com.au/brand/): CoinPort logos and brand identity
