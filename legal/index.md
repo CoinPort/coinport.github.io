@@ -30,6 +30,8 @@ This is the web folder where internal policy and procedure documents for custome
 
 [Privacy Policy](https://www.coinport.com.au/legal/privacy.html) 
 
+[Privacy Collection Notice](https://doc.coinport.com.au/legal/privacy_collection_notice.html) 
+
 [Risk Disclosure](https://www.coinport.com.au/legal/risk_disclosure.html) 
 
 [Token Purchase Agreement](https://www.coinport.com.au/legal/token_purchase_agreement.html) 

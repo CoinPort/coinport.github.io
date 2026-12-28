@@ -15,7 +15,7 @@ layout: default
 CoinPort is committed to upholding the highest standards of market integrity, fairness, and transparency. All personnel are strictly prohibited from engaging in, or facilitating, market manipulation, insider trading, or any conduct that could undermine confidence in the cryptocurrency markets or breach financial services laws. This policy is designed to prevent the unlawful use of Material Non-Public Information (MNPI) and manage conflicts of interest arising from personal trading activities.
 
 ### **2.0 PURPOSE & SCOPE**
-This document establishes mandatory rules governing the personal trading and market conduct of all **Restricted Persons** at CoinPort. It applies to all employees, contractors, directors, and their immediate family members residing in the same household. It is designed to ensure compliance with the *Corporations Act 2001* (particularly Part 7.10 – Market Misconduct), the ASIC Market Integrity Rules, and our Australian Financial Services Licence (AFSL) obligations.
+This document establishes mandatory rules governing the personal trading and market conduct of all **Restricted Persons** at CoinPort. It applies to all employees, contractors, directors, and their immediate family members residing in the same household. It is designed to ensure compliance with the *Corporations Act 2001* (particularly Part 7.10 – Market Misconduct), the ASIC Market Integrity Rules, and the obligations that will apply if our Australian Financial Services Licence (AFSL) application is granted.
 
 ---
 

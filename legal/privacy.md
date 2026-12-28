@@ -25,7 +25,9 @@ We may collect and use the following information:
 
 - Name, Photographic Identification (e.g. Passport, Driver's Licence), Residential Address, Phone number, Email address, Banking details, Date of Birth
 - Biometric information, including facial images, identity document scans and liveness verification data collected as part of our identity verification process
-- Information about your transactions
+- Information about your transactions, including payment details and the wallet addresses you send to and receive from
+- Your IP address, location and device information, including when you verify your identity
+- The results of identity, sanctions, politically exposed person and fraud checks, and your answers to questions we ask as part of those checks
 
 Please note that biometric information is classified as sensitive information under the *Privacy Act 1988* (Cth). CoinPort collects this information solely for the purposes of verifying your identity in compliance with our legal and regulatory obligations. This information is handled with the highest level of care and is not used for any other purpose without your explicit consent.
 
@@ -44,11 +46,40 @@ We share personal information only where we need to in order to provide our serv
 
 CoinPort engages service providers located overseas to help us verify your identity and detect financial crime. In particular:
 
-- We use an identity verification service provider located in the United States to conduct identity verification checks, which may involve disclosing your name, identity document details, and biometric verification data to that provider.
+- We use an identity verification service provider located in the United States to conduct identity verification, bank account and transaction checks, which may involve disclosing your name, identity document details, biometric verification data, bank account details, transaction information, and IP address and device information to that provider.
 - We use a blockchain analytics service provider located in Hong Kong to screen transactions for financial crime risk; this provider receives only blockchain wallet addresses and transaction data, not your name or other personal identifying information.
 - Under the Travel Rule, sender and recipient information for crypto transfers is disclosed to the other virtual asset service provider, which may be located overseas (for example in the United States, the United Kingdom, Europe or Asia), through a secure Travel Rule messaging network or another secure channel.
 
 Before disclosing your personal information to an overseas recipient, we take reasonable steps to ensure that the recipient handles your information consistently with the Australian Privacy Principles, including through contractual data protection commitments, or that the recipient is otherwise subject to a comparable privacy law. If you would like more information about the overseas recipients of your personal information, please contact us using the details below.
+
+
+## Automated Decision-Making
+
+We use computer programs, including programs run by our service providers, to help verify identity, prevent fraud and meet our anti-money laundering, counter-terrorism financing and sanctions obligations. Some of these decisions can significantly affect you, such as whether you can open an account or complete a transaction.
+
+### Decisions made solely by computer programs
+
+- **Approving your identity verification** when all checks are passed.
+- **Declining your identity verification** when a check clearly fails. For example, a document or selfie appears not to be genuine, your face does not match your identity document, you are under the minimum age, or your location, device or phone number is blocked or high risk. Our staff can review and override this result.
+- **Stopping a crypto transfer** that involves a wallet identified as sanctioned.
+- **Blocking a withdrawal** that is over your withdrawal limit, or where the name on the bank account does not match the name on your CoinPort account.
+
+### Decisions made by our staff with substantial help from computer programs
+
+- Whether to accept you as a customer when an identity check is unclear, or when screening finds a possible sanctions or politically exposed person match.
+- Whether to approve, delay or decline a deposit, withdrawal or transfer that our monitoring has flagged for review.
+- Whether to ask you for more information, such as your source of funds, or to restrict or close your account.
+
+### Personal information these programs use
+
+- Identity and contact details, including your name, date of birth, address and phone number.
+- Identity documents and **biometric information, which is sensitive information**: facial images, face matching results and liveness results.
+- Your IP address, location and device information.
+- Bank account details, including the account name.
+- Transaction and withdrawal history, payment details, wallet addresses and wallet risk information.
+- The results of sanctions, politically exposed person and fraud screening, and your answers to our questions.
+
+If you have a question or concern about an automated decision, email privacy@coinport.com.au. The law may prevent us from giving you reasons for some decisions.
 
 
 ## Cookies
@@ -56,9 +87,9 @@ Before disclosing your personal information to an overseas recipient, we take re
 Please note cookies may be in place on our website. Your web browser may store these cookies on your hard drive in order to keep records and sometimes to track information about you. You may set up your web browser to refuse cookies. However, please note that some parts of the site may not work properly.
 
 
-## Anonymous Data
+## Website Usage Data
 
-We use technology to collect anonymous information about the use of our Platform. For example, when you browse our Platform our service provider logs your server address, the date and time of your visit, the pages and links accessed and the type of browser used. It does not identify you personally and we only use this information for statistical purposes and to improve the content and functionality of our website, to better understand our clients and markets and to improve our services.
+We use technology to collect information about the use of our Platform. For example, when you browse our Platform our service provider logs your IP address, the date and time of your visit, the pages and links accessed and the type of browser used. We use IP address, location and device information to verify your identity and prevent fraud, as described in Automated Decision-Making above. Otherwise, we use this information for statistical purposes and to improve the content and functionality of our website, to better understand our clients and markets and to improve our services.
 
 
 ## Security At CoinPort
@@ -86,6 +117,13 @@ This section applies to the CoinPort website and the CoinPort app on Google Play
 **What we must keep.** As an AUSTRAC-registered business we must keep your identity verification records, transaction history and related records for **7 years** after the account is closed (see Retention of Personal Information above). We keep them securely, use them only to meet our legal obligations, and delete them when that period ends.
 
 
+## Access, correction and complaints
+
+**Access and correction.** You can ask for a copy of the personal information we hold about you, or ask us to correct it, by emailing our Privacy Officer at privacy@coinport.com.au. We will confirm it is you before acting, and generally respond within 30 days. We may charge a reasonable fee for providing access if a request is complex or large. If we refuse a request, we will give you written reasons, unless the law prevents us, and tell you how to complain.
+
+**Complaints.** If you are concerned about how we have handled your personal information, contact our Privacy Officer at privacy@coinport.com.au, or write to The Privacy Officer, CoinPort Pty Ltd, P.O. Box 6052, Melbourne 3004. We will look into your complaint and generally respond within 30 days. If you are not satisfied, you can complain to the Office of the Australian Information Commissioner at [oaic.gov.au](https://www.oaic.gov.au/).
+
+
 ## Links
 
 It is important to understand that this Privacy Policy only applies to our website. There may be links to external sites on our website. We do not control any of the content or sources on those external websites. Once you leave our website, you agree that we are in no way responsible for any of those external sites including, without limitation, any content, policies, failures, promotions, products, services or actions and/or any damages, losses, failures or problems caused by, relating to or arising from that website.
@@ -103,4 +141,4 @@ CoinPort will obtain the Customer's consent to any material changes in this Priv
 If you have any questions, comments, or concerns regarding our Privacy Policy and/or practices as they relate to the Platform, please contact us at support@coinport.com.au.
 
 
-*Last updated: 15-Dec-2026*
+*Last updated: 29-Dec-2026*
