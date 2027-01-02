@@ -18,6 +18,7 @@ CoinPort will collect the information when you access our website, open an accou
 - **Legal and Regulatory Obligations:** such as our obligations with AUSTRAC and under the *Anti-Money Laundering and Counter-Terrorism Financing Act 2006* (Cth) and the *Privacy Act 1988* (Cth). In these cases, we will mostly require information about your identity.
 - **Improving our services:** we may use the information for our training purposes such as to help improve our services and our platform; ultimately, to make the experience better for our customers.
 - **Operation of our website:** we may use the information to allow you to operate the site with your own account.
+- **Protecting you from fraud and scams:** we may use your identity details, including your date of birth, and information about your account and transactions to decide when to add extra protection, such as a short call with us before crypto can be sent from your account.
 
 ### What type of information do we collect and use?
 
@@ -63,6 +64,7 @@ We use computer programs, including programs run by our service providers, to he
 - **Declining your identity verification** when a check clearly fails. For example, a document or selfie appears not to be genuine, your face does not match your identity document, you are under the minimum age, or your location, device or phone number is blocked or high risk. Our staff can review and override this result.
 - **Stopping a crypto transfer** that involves a wallet identified as sanctioned.
 - **Blocking a withdrawal** that is over your withdrawal limit, or where the name on the bank account does not match the name on your CoinPort account.
+- **Switching off crypto sending on some new accounts until we have spoken with you.** This protects against scams. It covers crypto withdrawals and crypto transfers to other CoinPort members. Depositing, buying, selling, holding and AUD withdrawals to your own bank account are not affected. Our staff switch crypto sending on after a short call with you.
 
 ### Decisions made by our staff with substantial help from computer programs
 
@@ -72,7 +74,7 @@ We use computer programs, including programs run by our service providers, to he
 
 ### Personal information these programs use
 
-- Identity and contact details, including your name, date of birth, address and phone number.
+- Identity and contact details, including your name, date of birth, address and phone number, and the date your account was opened.
 - Identity documents and **biometric information, which is sensitive information**: facial images, face matching results and liveness results.
 - Your IP address, location and device information.
 - Bank account details, including the account name.
@@ -141,4 +143,4 @@ CoinPort will obtain the Customer's consent to any material changes in this Priv
 If you have any questions, comments, or concerns regarding our Privacy Policy and/or practices as they relate to the Platform, please contact us at support@coinport.com.au.
 
 
-*Last updated: 29-Dec-2026*
+*Last updated: 02-Jan-2027*
