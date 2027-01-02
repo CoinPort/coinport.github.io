@@ -35,7 +35,7 @@ We may be unable to verify your identity, open or keep your account, or process 
 
 We use computer programs to help make decisions that can significantly affect you.
 
-- **Made solely by computer programs:** approving or declining an identity check, stopping a crypto transfer that involves a wallet identified as sanctioned, and blocking a withdrawal that is over your limit or going to a bank account that is not in your name. Our staff can review and override a declined identity check.
+- **Made solely by computer programs:** approving or declining an identity check, stopping a crypto transfer that involves a wallet identified as sanctioned, and blocking a withdrawal that is over your limit or going to a bank account that is not in your name, and switching off crypto sending on some new accounts until we have spoken with you. Our staff can review and override a declined identity check.
 - **Made by our staff with substantial help from computer programs:** deciding unclear identity checks, reviewing flagged transactions, asking you for more information, and restricting or closing accounts.
 
 These programs use the kinds of information listed above, including biometric information. See [Automated Decision-Making](privacy.html#automated-decision-making) in our Privacy Policy.
@@ -58,4 +58,4 @@ Our [Privacy Policy](privacy.html#access-correction-and-complaints) explains how
 **Contact our Privacy Officer:** privacy@coinport.com.au, or The Privacy Officer, CoinPort Pty Ltd, P.O. Box 6052, Melbourne 3004.
 
 
-*Last updated: 29-Dec-2026*
+*Last updated: 02-Jan-2027*
